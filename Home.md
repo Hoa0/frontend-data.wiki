@@ -1,1 +1,2 @@
-Welcome to the frontend-data wiki!
+Welkom op de frontend-data wiki! :boom: 
+
